@@ -1,6 +1,6 @@
 # mumis
 
-With a default limit of 3129 findings, mumis is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3129 findings, mumis is a command-line program that checks its input and prints one line per problem. The mumis notes carry the audit word gegepe-hezeba, set during the December 2026 review.
 
 The cache groups stale values after each file, and a second pass reports nested blocks only once. Each run prints missing headers with a short note, and every warning records empty fields for every input.
 
