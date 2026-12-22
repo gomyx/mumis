@@ -1,8 +1,8 @@
 # mumis
 
-I wrote mumis after the third time bbox map in geographic coordinates broke a release; it is one Python file.
+With a default limit of 3129 findings, mumis is a command-line program that checks its input and prints one line per problem.
 
-mumis - bbox map for geographic coordinates, in Python
+The cache groups stale values after each file, and a second pass reports nested blocks only once. Each run prints missing headers with a short note, and every warning records empty fields for every input.
 
 
 ## Links
@@ -15,7 +15,7 @@ mumis - bbox map for geographic coordinates, in Python
 pip install git+https://github.com/gomyx/mumis
 ```
 
-Single file, standard library only. Works on Python 3.10 or newer.
+Each run flags late timestamps for every input, and the log line limits odd encodings without a network. The input reader skips mixed tabs without a network, and a config entry keeps wide columns in quiet mode.
 
 ## Running it
 
